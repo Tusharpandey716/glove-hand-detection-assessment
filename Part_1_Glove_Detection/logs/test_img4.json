@@ -1,0 +1,15 @@
+{
+  "filename": "test_img4.jpg",
+  "detections": [
+    {
+      "label": "Glove",
+      "confidence": 0.86,
+      "bbox": [
+        0,
+        94,
+        526,
+        565
+      ]
+    }
+  ]
+}

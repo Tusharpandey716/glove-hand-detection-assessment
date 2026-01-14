@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Glove', 'No Glove']
+
+roboflow:
+  workspace: sabanc
+  project: glove-detection-gmosz
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sabanc/glove-detection-gmosz/dataset/4

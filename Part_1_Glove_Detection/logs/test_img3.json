@@ -1,0 +1,15 @@
+{
+  "filename": "test_img3.jpg",
+  "detections": [
+    {
+      "label": "No Glove",
+      "confidence": 0.97,
+      "bbox": [
+        210,
+        255,
+        528,
+        640
+      ]
+    }
+  ]
+}
